@@ -1,36 +1,27 @@
-# Portfólio Web Pessoal
+# Portfolio — Yuri Ribeiro Moraes
 
-Este é um projeto de portfólio web desenvolvido como parte de uma atividade acadêmica. O objetivo foi criar uma página estática utilizando **HTML** e **CSS**, representando um portfólio pessoal com informações como biografia, habilidades, projetos e formas de contato.
+Portfolio bilíngue (português e inglês) de Yuri Ribeiro Moraes, desenvolvedor fullstack júnior e estudante de Análise e Desenvolvimento de Sistemas na Universidade CEUMA.
 
-## Tecnologias Utilizadas
+## Conteúdo
 
-- HTML5
-- CSS3
+- Apresentação, experiência e formação
+- Tecnologias organizadas por área
+- Projetos Adequa STC e Recanto Judô
+- Contato, GitHub e LinkedIn
+- Currículo bilíngue em HTML, com opção para imprimir ou salvar em PDF
 
-> Nenhum framework, biblioteca ou linguagem adicional foi utilizada.
+## Tecnologias
 
-## Funcionalidades
+- HTML5 semântico
+- CSS3 responsivo
+- JavaScript para alternar o idioma
 
-- Página inicial com uma breve apresentação
-- Seção de **sobre mim**
-- Listagem de **habilidades**
-- Galeria de **projetos**
-- Sessão de **contato** (sem funcionalidade dinâmica)
+## Como visualizar
 
-## Objetivo do Projeto
+Abra `index.html` em um navegador. Use o botão **EN / PT** para alternar o idioma. Em `curriculo.html`, selecione **Imprimir / salvar em PDF** para gerar uma cópia em PDF pelo navegador.
 
-Desenvolver uma página web estática como introdução ao desenvolvimento front-end, praticando a estruturação de conteúdo com HTML e a estilização com CSS.
+## Contato
 
-##  Como visualizar
-
-1. Clone o repositório ou baixe os arquivos:
-   git clone https://github.com/yuriribeirodev/projeto-portfolio.git
-2.  Abra o arquivo 'index.html' em qualquer navegador.
-
-##  Autor
-
-- Yuri Ribeiro
-- Curso: Análise e desenvolvimento de sistemas
-- Universidade: CEUMA
-
-
+- GitHub: [github.com/yuriribeirodev](https://github.com/yuriribeirodev)
+- LinkedIn: [linkedin.com/in/yuriribeirodev](https://www.linkedin.com/in/yuriribeirodev/)
+- E-mail: [yuriribeirodev@gmail.com](mailto:yuriribeirodev@gmail.com)
